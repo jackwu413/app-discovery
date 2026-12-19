@@ -1,38 +1,150 @@
 [
   {
     "id": 1,
-    "name": "Cara Care: IBS, FODMAP Tracker",
-    "tagline": "Cara Care takes the mystery out of your digestion. It’s the easiest way to manag...",
-    "description": "Cara Care takes the mystery out of your digestion. It’s the easiest way to manage and track gut issues like IBS, IBD, GERD, Celiac, dyspepsia, or food intolerances.\n\nTrack your poop, stress, food, pain, and other symptoms (e.g. from IBS) with just a few taps. \n\nThe app shows you what your food, symp",
-    "category": "Food Sensitivities / Allergies",
+    "name": "Nursing Dictionary by Farlex",
+    "tagline": "Nursing Dictionary by Farlex is a medical dictionary app specifically for nurses...",
+    "description": "Nursing Dictionary by Farlex is a medical dictionary app specifically for nurses. Get free, instant access to more than 56,000 medical terms, 4,000 entries on medications, and 9,000 images, all from authoritative sources, including McGraw-Hill, Houghton Mifflin, Gale, Elsevier, and more.\n\nWhether yo",
+    "category": "Nurses / Healthcare Shift Workers",
     "tags": [
-      "fodmap tracker",
+      "nursing notes app",
       "iOS"
     ],
-    "url": "https://apps.apple.com/us/app/cara-care-ibs-fodmap-tracker/id1133687886?uo=4",
-    "icon": "🥜",
-    "rating": 4.78404,
-    "reviews": 4677,
-    "developer": "HiDoc Technologies GmbH"
+    "url": "https://apps.apple.com/us/app/nursing-dictionary-by-farlex/id1021594421?uo=4",
+    "icon": "🏥",
+    "rating": 4.73852,
+    "reviews": 849,
+    "developer": "Farlex, Inc."
   },
   {
     "id": 2,
-    "name": "MFIT Personal",
-    "tagline": "MFIT Personal is the best app for personal trainers\n\nEverything you need in one ...",
-    "description": "MFIT Personal is the best app for personal trainers\n\nEverything you need in one place: anamnesis, physical evaluation, workout prescription, client feedback, and payment collection!\n\nWORK FROM ANYWHERE\nPrescribe workouts wherever you prefer, setting dates, loads, intervals, and number of sets.\n\nMORE",
-    "category": "Personal Trainers / Fitness Instructors",
+    "name": "Incidents+",
+    "tagline": "Report office referrals, minor incidents, tardies, and merits; schedule and foll...",
+    "description": "Report office referrals, minor incidents, tardies, and merits; schedule and follow through with consequences; and troubleshoot student conduct.\n\n---\n\nIncidents+ replaces your referral process with a modern, efficient workflow that gives you time back to reinvest in school climate and delivers the re",
+    "category": "Teachers / Tutors",
     "tags": [
-      "personal trainer client app",
+      "student behavior tracker",
       "iOS"
     ],
-    "url": "https://apps.apple.com/us/app/mfit-personal/id1283273690?uo=4",
-    "icon": "💪",
-    "rating": 4.90702,
-    "reviews": 3990,
-    "developer": "MFIT PERSONAL APP LTDA"
+    "url": "https://apps.apple.com/us/app/incidents/id1446924584?uo=4",
+    "icon": "📚",
+    "rating": 4.88525,
+    "reviews": 488,
+    "developer": "EducatorsHandbook.com"
   },
   {
     "id": 3,
+    "name": "Tip Calculator % Pro",
+    "tagline": "Tip Calculator % features fast bill entry and splitting, ideal for those dining ...",
+    "description": "Tip Calculator % features fast bill entry and splitting, ideal for those dining out or having drinks with friends.\n\n• Splits bill with ease!\n• Rounding feature!\n• Fast loading!  No Ads!\n• Save more $$$ with Tax mode, to apply Tip % to pre-tax Subtotal\n\nWhat our users are saying...\n\n \"Simple. To the ",
+    "category": "Servers / Bartenders / Hospitality",
+    "tags": [
+      "tip calculator server",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/tip-calculator-pro/id534950419?uo=4",
+    "icon": "🍽️",
+    "rating": 4.81941,
+    "reviews": 886,
+    "developer": "Skol Games LLC"
+  },
+  {
+    "id": 4,
+    "name": "Andante Music Practice Journal",
+    "tagline": "Reach your musical goals with Andante, the practice companion app for musicians....",
+    "description": "Reach your musical goals with Andante, the practice companion app for musicians. By combining essential practice tools like metronome, session tracking, as well as motivation features like practice streaks, Andante helps you stay organized and motivated. Made by a musician for musicians.\n\n** Log you",
+    "category": "Musicians / DJs",
+    "tags": [
+      "music practice tracker",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/andante-music-practice-journal/id1530262372?uo=4",
+    "icon": "🎵",
+    "rating": 4.85899,
+    "reviews": 3163,
+    "developer": "Miles Vinson"
+  },
+  {
+    "id": 5,
+    "name": "GAMEYE",
+    "tagline": "Elevate your game collecting experience with GAMEYE! Seamlessly track games, sys...",
+    "description": "Elevate your game collecting experience with GAMEYE! Seamlessly track games, systems, accessories, guides, amiibo, and your backlog—all in one place. Uncover the worth of your collection and make savvy deals with confidence.\n\nGAMEYE 6.0 has arrived! Along with the user driven database that 5.0 broug",
+    "category": "Board Game Collectors",
+    "tags": [
+      "board game collection tracker",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/gameye/id1105342771?uo=4",
+    "icon": "🎲",
+    "rating": 4.80696,
+    "reviews": 2730,
+    "developer": "Harrison Holzhauer"
+  },
+  {
+    "id": 6,
+    "name": "Meal Planner & Weekly Menu",
+    "tagline": "Did you know that meal planning can improve your health and mood? YouMealPlan is...",
+    "description": "Did you know that meal planning can improve your health and mood? YouMealPlan is a beautiful all-in-one weekly meal planner that makes meal planning and preparation simple and fun.\n\nPLAN YOUR MEALS WITH A BEAUTIFUL DESIGN\nCreate weekly meal plans, organize recipes and automatically generate grocery ",
+    "category": "Meal Preppers",
+    "tags": [
+      "meal prep planner",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/meal-planner-weekly-menu/id6460821436?uo=4",
+    "icon": "🥗",
+    "rating": 4.80988,
+    "reviews": 1762,
+    "developer": "Raquel Martinez Figueirido"
+  },
+  {
+    "id": 7,
+    "name": "Hours & Pay Tracker: atWork",
+    "tagline": "Easily track your work hours, overtime, and earnings with atWork — the simple ti...",
+    "description": "Easily track your work hours, overtime, and earnings with atWork — the simple time tracker and timesheet app for freelancers, contractors, and hourly employees. See where your time goes, how much you’ve earned, and manage jobs, shifts, and clients all in one place. Create custom timesheets with all ",
+    "category": "Freelancers / Gig Workers",
+    "tags": [
+      "freelance time tracking",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/hours-pay-tracker-atwork/id857189697?uo=4",
+    "icon": "💼",
+    "rating": 4.74793,
+    "reviews": 3860,
+    "developer": "Sergej Steinbach"
+  },
+  {
+    "id": 8,
+    "name": "Onrise: Habit Tracker & Focus",
+    "tagline": "Onrise helps you to build beneficial habits, provides a Pomodoro timer to work m...",
+    "description": "Onrise helps you to build beneficial habits, provides a Pomodoro timer to work more effectively and increase productivity, and a journal to keep track of everything. Standing on the latest research about behavior design and productivity, Onrise is your guide to achieving your goals. Give it a try an",
+    "category": "Habit Tracking",
+    "tags": [
+      "habit building app",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/onrise-habit-tracker-focus/id1547137474?uo=4",
+    "icon": "✅",
+    "rating": 4.83856,
+    "reviews": 2645,
+    "developer": "Maximilian Munker"
+  },
+  {
+    "id": 9,
+    "name": "Medication Reminder & Refills",
+    "tagline": "MedicaApp reminds you to take your medications at the right time, and organizes ...",
+    "description": "MedicaApp reminds you to take your medications at the right time, and organizes medical scripts for you and the people you care for.\n\nThis is what you just need to take your overwhelming meds on time. You will love its ease, functionality, gorgeous graphics, and subtle animations. Download the award",
+    "category": "Medication Management",
+    "tags": [
+      "refill reminder app",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/medication-reminder-refills/id847597596?uo=4",
+    "icon": "💉",
+    "rating": 4.28169,
+    "reviews": 284,
+    "developer": "IRWAA"
+  },
+  {
+    "id": 10,
     "name": "A+ Teacher's Aide",
     "tagline": "Grading\n Both weighted and total points options\n Drop lowest or drop specific gr...",
     "description": "Grading\n Both weighted and total points options\n Drop lowest or drop specific grades\n\nAttendance\n User-defined attendance statuses\n Track behavior using attendance\n Automatically compute grades from attendance\n\nReports\n Individual and class level graphical reports\n E-mail reports to students or pare",
@@ -48,295 +160,39 @@
     "developer": "Room 220"
   },
   {
-    "id": 4,
-    "name": "MedManage Daily Medication Log",
-    "tagline": "Use MedManage to help log and manage your medications, or help take care of your...",
-    "description": "Use MedManage to help log and manage your medications, or help take care of your family members.\n\nMedManage has a wide range of uses including monitoring chronic diseases, elder and geriatric care management, birth control reminders, and even to help monitor opioid and other potential dangerous subs",
-    "category": "People with Chronic Illness",
+    "id": 11,
+    "name": "Puppy Potty Log: PupIQ",
+    "tagline": "PupIQ is a puppy potty log and prediction app designed to make dog potty trainin...",
+    "description": "PupIQ is a puppy potty log and prediction app designed to make dog potty training easier, calmer, and more predictable.\n\nWhether you are raising a young pup or training a dog, PupIQ helps you log pee and poop events, understand patterns, and predict your dog’s next toilet break with confidence.\n\nPup",
+    "category": "Pet Owners",
     "tags": [
-      "medication log chronic",
+      "dog potty tracker",
       "iOS"
     ],
-    "url": "https://apps.apple.com/us/app/medmanage-daily-medication-log/id1352800344?uo=4",
-    "icon": "💊",
-    "rating": 4.17717,
-    "reviews": 254,
-    "developer": "Medidex Inc."
+    "url": "https://apps.apple.com/us/app/puppy-potty-log-pupiq/id6756012049?uo=4",
+    "icon": "🐾",
+    "rating": 4.49451,
+    "reviews": 91,
+    "developer": "Astrochimp SRL"
   },
   {
-    "id": 5,
-    "name": "Inventory Now: Stock Tracker",
-    "tagline": "Know what you have, where it is, and your take home profits at a glance. Invento...",
-    "description": "Know what you have, where it is, and your take home profits at a glance. Inventory Now tracks every item from purchase to sale — barcode scanning, real-time team sync, Square checkout, and true profit after expenses. Built for resellers, small shops, and any team managing stock across locations.\n\nSC",
-    "category": "Thrifters / Vintage Shoppers",
-    "tags": [
-      "reseller inventory app",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/inventory-now-stock-tracker/id313140115?uo=4",
-    "icon": "👗",
-    "rating": 4.7317,
-    "reviews": 697,
-    "developer": "logan sease"
-  },
-  {
-    "id": 6,
-    "name": "ADHD Tools for Goblins",
-    "tagline": "Big tasks can feel hard to start. ADHD Tools helps you find a smaller next step,...",
-    "description": "Big tasks can feel hard to start. ADHD Tools helps you find a smaller next step, organize scattered thoughts, and make room to focus.\nBREAK IT DOWN\nTurn an overwhelming task into clear, manageable steps and save them to your to-do list.\nGET THOUGHTS OUT OF YOUR HEAD\nUse Brain Dump to turn scattered ",
-    "category": "People with ADHD",
-    "tags": [
-      "adhd reminder app",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/adhd-tools-for-goblins/id6817659098?uo=4",
-    "icon": "🧠",
-    "rating": 4.80952,
-    "reviews": 42,
-    "developer": "Huong Phan"
-  },
-  {
-    "id": 7,
-    "name": "SplitIt: Group Bill Splitter",
-    "tagline": "SPLIT THE BILL, SHARE PHOTOS, & PAY / REQUEST FRIENDS\nSplit and share any expens...",
-    "description": "SPLIT THE BILL, SHARE PHOTOS, & PAY / REQUEST FRIENDS\nSplit and share any expense — no more headaches from calculating totals and asking who got what.\n• Upload a receipt to begin splitting items with friends\n• Select who's on the receipt, update and claim items\n• Easily pay or request payment from f",
-    "category": "Roommates / Shared Living",
-    "tags": [
-      "roommate expense splitter",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/splitit-group-bill-splitter/id6472703319?uo=4",
-    "icon": "🏠",
-    "rating": 4.85354,
-    "reviews": 833,
-    "developer": "Feast Labs LLC"
-  },
-  {
-    "id": 8,
-    "name": "Habit Tracker - Daily Goals",
-    "tagline": "No ads & no subscription.\nHabit Tracker is an app designed to help you build pos...",
-    "description": "No ads & no subscription.\nHabit Tracker is an app designed to help you build positive habits and achieve your goals. Reminders, tracking statistics, habit analysis with charts, and motivation on your path to success - all in one app.\n\nUseful Features:\n\nTwo Types of Habits: Build good habits and elim",
-    "category": "Habit Tracking",
-    "tags": [
-      "daily routine tracker",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/habit-tracker-daily-goals/id6480042457?uo=4",
-    "icon": "✅",
-    "rating": 4.85458,
-    "reviews": 3672,
-    "developer": "Uniqo Lab."
-  },
-  {
-    "id": 9,
-    "name": "PrimeLister: Crosslisting App",
-    "tagline": "Transform Your Poshmark Experience with Poshmark Bot! \n\nUnlock the power of auto...",
-    "description": "Transform Your Poshmark Experience with Poshmark Bot! \n\nUnlock the power of automation and skyrocket your Poshmark success with our all-in-one Poshmark automation tool. Designed for savvy sellers, Poshmark Pro Bot is your secret weapon to maximizing visibility, sales, and efficiency. Here's how we r",
+    "id": 12,
+    "name": "SwiftSeller: Poshmark Bot",
+    "tagline": "Making money on Poshmark is hard, we get it. Becoming a successful reseller requ...",
+    "description": "Making money on Poshmark is hard, we get it. Becoming a successful reseller requires constantly sharing, offering to likers, and engaging with the community. Doing this manually is impossible. If you don't use a bot for Poshmark you will be at a disadvantage and your sales will suffer. Let SwiftSell",
     "category": "Thrifters / Vintage Shoppers",
     "tags": [
       "poshmark listing helper",
       "iOS"
     ],
-    "url": "https://apps.apple.com/us/app/primelister-crosslisting-app/id6478108527?uo=4",
+    "url": "https://apps.apple.com/us/app/swiftseller-poshmark-bot/id1568044125?uo=4",
     "icon": "👗",
-    "rating": 4.87833,
-    "reviews": 2441,
-    "developer": "PrimeLister"
-  },
-  {
-    "id": 10,
-    "name": "Everfit - Train smart",
-    "tagline": "Everfit is the #1 Fitness Intelligence platform built to connect fitness coaches...",
-    "description": "Everfit is the #1 Fitness Intelligence platform built to connect fitness coaches and clients. Our goal is to help coaches save time, stay organized, streamline daily work, and empower their clients — so they can grow their business and do more of what they love.\n\nFitness Intelligence is at the core ",
-    "category": "Personal Trainers / Fitness Instructors",
-    "tags": [
-      "personal trainer client app",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/everfit-train-smart/id1438926364?uo=4",
-    "icon": "💪",
-    "rating": 4.708,
-    "reviews": 2726,
-    "developer": "Everfit Technologies Inc."
-  },
-  {
-    "id": 11,
-    "name": "Brew Cloud: Homebrew Recipes",
-    "tagline": "Brew Cloud is a homebrewing app for iPhone and iPad that brings beer recipe desi...",
-    "description": "Brew Cloud is a homebrewing app for iPhone and iPad that brings beer recipe design, brewing calculators, and a digital brew log into one place. Plan your next homebrew, calculate recipe targets, and track each batch from brew day through fermentation.\n\nDESIGN YOUR BEER RECIPES\nBuild recipes with fer",
-    "category": "Home Brewers / Cocktail Enthusiasts",
-    "tags": [
-      "beer brewing calculator",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/brew-cloud-homebrew-recipes/id1254193793?uo=4",
-    "icon": "🍺",
-    "rating": 4.54958,
-    "reviews": 353,
-    "developer": "Avocado Toast Co."
-  },
-  {
-    "id": 12,
-    "name": "SuperNote Notes Recorder+Photo",
-    "tagline": "NOTES + RECORDING + PHOTOS + REMINDERS\nAuto-organized with color code / category...",
-    "description": "NOTES + RECORDING + PHOTOS + REMINDERS\nAuto-organized with color code / category\n\nPerfect for Lectures, Meetings, Conferences, Interviews, Debriefings, Brainstorming, Quick notes, To-Do Lists, Planning, and more. \n\nAwesome for Work, School and Daily Life.\n\nType, record, or type while recording/playi",
-    "category": "Nurses / Healthcare Shift Workers",
-    "tags": [
-      "nursing notes app",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/supernote-notes-recorder-photo/id484001216?uo=4",
-    "icon": "🏥",
-    "rating": 4.85088,
-    "reviews": 4480,
-    "developer": "FITNESS22 LTD"
+    "rating": 4.53686,
+    "reviews": 624,
+    "developer": "Renegon LLC"
   },
   {
     "id": 13,
-    "name": "dubbii: ADHD Cleaning & Focus",
-    "tagline": "Meet dubbii! The body doubling app that helps you tackle cleaning, overcome over...",
-    "description": "Meet dubbii! The body doubling app that helps you tackle cleaning, overcome overwhelm and finally get things done, with a little help from your friends.\n\nCreated by ADHD Love, dubbii brings real people together to make everyday tasks feel easier. Join live body doubling sessions, follow along with c",
-    "category": "People with ADHD",
-    "tags": [
-      "body doubling app",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/dubbii-adhd-cleaning-focus/id6450302677?uo=4",
-    "icon": "🧠",
-    "rating": 4.83929,
-    "reviews": 840,
-    "developer": "ADHD Love"
-  },
-  {
-    "id": 14,
-    "name": "The Palmetto App",
-    "tagline": "Take control of your energy with the Palmetto app. Monitor your solar system, tr...",
-    "description": "Take control of your energy with the Palmetto app. Monitor your solar system, track home energy usage, connect with expert support, and maximize your savings — all in one place. Whether you're a solar customer or just starting your clean energy journey, Palmetto makes it easy to understand and optim",
-    "category": "Introverts",
-    "tags": [
-      "social energy app",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/the-palmetto-app/id1198633065?uo=4",
-    "icon": "🔋",
-    "rating": 4.27154,
-    "reviews": 1451,
-    "developer": "Palmetto Solar, LLC"
-  },
-  {
-    "id": 15,
-    "name": "Gratitude Journal - The Life-changing App",
-    "tagline": "Record grateful things happening in your life with Gratitude Journal, the best d...",
-    "description": "Record grateful things happening in your life with Gratitude Journal, the best digital journal. It’s not just yet another Journal APP! Gratitude Journal is your best companion that helps capture the most grateful moment on the go. \n\nOprah winfrey kept a gratitude journal for a full decade without fa",
-    "category": "Journaling / Bullet Journaling",
-    "tags": [
-      "gratitude journal app",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/gratitude-journal-the-life-changing-app/id402667476?uo=4",
-    "icon": "📔",
-    "rating": 4.69377,
-    "reviews": 578,
-    "developer": "PPL Development Company LLC"
-  },
-  {
-    "id": 16,
-    "name": "MyPetsWellness",
-    "tagline": "In order to use this application, you will need to have your email address regis...",
-    "description": "In order to use this application, you will need to have your email address registered with a participating veterinary office using AppointMaster™ services. Ask your veterinarian today.\n.......\nMyPetsWellness™ - Connects your Pet to your Veterinarian online! \nMyPetsWellness™ features unique technolog",
-    "category": "Pet Owners",
-    "tags": [
-      "vet appointment tracker",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/mypetswellness/id971941597?uo=4",
-    "icon": "🐾",
-    "rating": 4.55959,
-    "reviews": 2752,
-    "developer": "VetsFirstChoice"
-  },
-  {
-    "id": 17,
-    "name": "UWorld Nursing",
-    "tagline": "Discover a better way to pass your nursing exams. The UWorld Nursing app connect...",
-    "description": "Discover a better way to pass your nursing exams. The UWorld Nursing app connects your digital course features to your mobile device for a seamless study experience. Visit nursing.uworld.com to begin your NCLEX-RN®, NCLEX-PN®, clinical med math, or FNP prep — free trials available!\n\nWhy UWorld? Beca",
-    "category": "Nurses / Healthcare Shift Workers",
-    "tags": [
-      "nursing notes app",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/uworld-nursing/id979446488?uo=4",
-    "icon": "🏥",
-    "rating": 4.73343,
-    "reviews": 2112,
-    "developer": "UWorld LLC"
-  },
-  {
-    "id": 18,
-    "name": "Gluten Free For Me",
-    "tagline": "No sign up, no paywalls, unlimited scans - Gluten Free For Me uses AI (artificia...",
-    "description": "No sign up, no paywalls, unlimited scans - Gluten Free For Me uses AI (artificial intelligence) and OCR (optical character recognition) to detect if a product contains gluten. \n\nTake the guesswork out of trying to decide if a product is safe to consume if you are coeliac/celiac or have a gluten into",
-    "category": "Food Sensitivities / Allergies",
-    "tags": [
-      "gluten free finder",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/gluten-free-for-me/id6475209394?uo=4",
-    "icon": "🥜",
-    "rating": 4.80302,
-    "reviews": 396,
-    "developer": "Adam First"
-  },
-  {
-    "id": 19,
-    "name": "Subscription Manager - Bills",
-    "tagline": "Subscription Manager makes it easy to track your recurring expenses, get bill re...",
-    "description": "Subscription Manager makes it easy to track your recurring expenses, get bill reminders, and understand exactly how much you’re spending—weekly, monthly, or yearly.\n\nSmart Reminders\nNever forget a due date again. Get timely notifications (opt-in only) before a subscription is due.\n\nKnow What You Owe",
-    "category": "Subscription Tracking",
-    "tags": [
-      "subscription tracker app",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/subscription-manager-bills/id1259029889?uo=4",
-    "icon": "💳",
-    "rating": 4.46429,
-    "reviews": 1680,
-    "developer": "Kango Studios LLC"
-  },
-  {
-    "id": 20,
-    "name": "CareLinx: In-Home Care",
-    "tagline": "Welcome to CareLinx by Sharecare\n\nWhether you're a senior seeking assistance wit...",
-    "description": "Welcome to CareLinx by Sharecare\n\nWhether you're a senior seeking assistance with daily tasks, a family member searching for reliable support for a loved one, a health plan member looking to use your in-home care benefit, or a caring professional searching for fulfilling opportunities, the CareLinx ",
-    "category": "Caregivers for Elderly",
-    "tags": [
-      "caregiver log app",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/carelinx-in-home-care/id1090663690?uo=4",
-    "icon": "🤝",
-    "rating": 4.47724,
-    "reviews": 2043,
-    "developer": "Sharecare, Inc."
-  },
-  {
-    "id": 21,
-    "name": "Tip Calculator & Bill Split",
-    "tagline": "Tip Calculator & Bill Splitter is an easy way to divide the restaurant bill betw...",
-    "description": "Tip Calculator & Bill Splitter is an easy way to divide the restaurant bill between your friends, helping you to calculate the gratuity and the taxes per person, and after you are done you can share it to your friends.\n\nNot willing to leave a tip percentage but a fixed tip? Don’t worry! Switch betwe",
-    "category": "Bill Splitting",
-    "tags": [
-      "dinner bill calculator",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/tip-calculator-bill-split/id1190244008?uo=4",
-    "icon": "🧾",
-    "rating": 4.61127,
-    "reviews": 1029,
-    "developer": "Rome Rock LLC"
-  },
-  {
-    "id": 22,
     "name": "CE HVAC Pro+",
     "tagline": "CE HVAC PRO is 100% free for HVAC technicians and always will be. Easily check w...",
     "description": "CE HVAC PRO is 100% free for HVAC technicians and always will be. Easily check warranty entitlement, available inventory, order status, manuals, and tech specs for all the HVAC models we carry. Our mission is to deliver the quality HVAC products you need, when you need them, provide expert technical",
@@ -347,60 +203,44 @@
     ],
     "url": "https://apps.apple.com/us/app/ce-hvac-pro/id512637219?uo=4",
     "icon": "🔧",
-    "rating": 4.71587,
-    "reviews": 1619,
+    "rating": 4.71358,
+    "reviews": 1620,
     "developer": "Watsco, Inc."
   },
   {
-    "id": 23,
-    "name": "Bullet Journal Companion",
-    "tagline": "The Bullet Journal® Companion 2.0 is designed from the ground up to help you get...",
-    "description": "The Bullet Journal® Companion 2.0 is designed from the ground up to help you get the most out of your BuJo® practice and your notebook. Version two is packed with the most requested features by the community.\n\nFEATURES:\n\n• The Log - Quickly capture Tasks, Events, and Notes when away from your notebo",
-    "category": "Journaling / Bullet Journaling",
+    "id": 14,
+    "name": "Pocket Pharmacist",
+    "tagline": "\"Pocket Pharmacist feels like you're talking to a live pharmacist versus reading...",
+    "description": "\"Pocket Pharmacist feels like you're talking to a live pharmacist versus reading through an encyclopedia!\"\n\nDownload now for a free trial.  Not impressed?  Simply unsubscribe and walk away without paying a dime (during the 1-week free trial period).\n\nDRUG INFORMATION\n∙ Drug summaries are curated and",
+    "category": "Medication Management",
     "tags": [
-      "bullet journal app",
+      "drug interaction checker",
       "iOS"
     ],
-    "url": "https://apps.apple.com/us/app/bullet-journal-companion/id1201419241?uo=4",
-    "icon": "📔",
-    "rating": 4.5062,
-    "reviews": 2015,
-    "developer": "Lightcage LLC"
+    "url": "https://apps.apple.com/us/app/pocket-pharmacist/id387365379?uo=4",
+    "icon": "💉",
+    "rating": 4.71549,
+    "reviews": 3891,
+    "developer": "Danike, Inc."
   },
   {
-    "id": 24,
-    "name": "PushFit",
-    "tagline": "You do push-ups. PushFit counts.\n\nPlace your iPhone on the ground beneath you an...",
-    "description": "You do push-ups. PushFit counts.\n\nPlace your iPhone on the ground beneath you and start pushing. The front camera tracks your face and counts every rep automatically. It even measures how deep each one goes. No tapping, no equipment, no excuses. Work out at home or anywhere.\n\nJoin 475,000+ people bu",
-    "category": "Personal Trainers / Fitness Instructors",
+    "id": 15,
+    "name": "LPN Notes: Clinical Guide",
+    "tagline": "\"Try before you buy\" - Download the FREE App, which includes sample content. In-...",
+    "description": "\"Try before you buy\" - Download the FREE App, which includes sample content. In-App purchase required to unlock all content.\n\nThis popular, easy-to-use guide delivers the practical, clinically oriented content you need to deliver safe and effective health care in hospital and home settings and is pe",
+    "category": "Nurses / Healthcare Shift Workers",
     "tags": [
-      "exercise demo app",
+      "nursing notes app",
       "iOS"
     ],
-    "url": "https://apps.apple.com/us/app/pushfit/id551162217?uo=4",
-    "icon": "💪",
-    "rating": 4.65899,
-    "reviews": 2431,
-    "developer": "Ben Humphries"
+    "url": "https://apps.apple.com/us/app/lpn-notes-clinical-guide/id1207813394?uo=4",
+    "icon": "🏥",
+    "rating": 4.7037,
+    "reviews": 54,
+    "developer": "Skyscape Medpresso Inc"
   },
   {
-    "id": 25,
-    "name": "ADHD Planner Organizer Planwoo",
-    "tagline": "Planwoo – Your Ultimate Daily Planner & Organizer\n\nTransform your life with Plan...",
-    "description": "Planwoo – Your Ultimate Daily Planner & Organizer\n\nTransform your life with Planwoo, the ultimate daily routine planner app designed to keep you organized, motivated, and productive. With a comprehensive suite of features, Planwoo empowers you to manage your daily tasks, build lasting habits, and ac",
-    "category": "People with ADHD",
-    "tags": [
-      "adhd planner app",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/adhd-planner-organizer-planwoo/id6497716500?uo=4",
-    "icon": "🧠",
-    "rating": 4.6201,
-    "reviews": 408,
-    "developer": "Vadzim Shaulouski"
-  },
-  {
-    "id": 26,
+    "id": 16,
     "name": "Mixit Cocktails: drink recipes",
     "tagline": "Mix up the cocktails out of the ingredients you have. Find signature cocktails c...",
     "description": "Mix up the cocktails out of the ingredients you have. Find signature cocktails crafted by select bartenders uniquely for this app.\n\nMixIt Cocktails is a rich library of cocktail recipes from all over the world. Classic, sour, long, bitter, strong, simple, unique — we have a recipe for each of them.\n",
@@ -416,7 +256,55 @@
     "developer": "MixIT"
   },
   {
-    "id": 27,
+    "id": 17,
+    "name": "Keep Receipt",
+    "tagline": "Keep Receipt helps you organize receipts, warranty papers, and important purchas...",
+    "description": "Keep Receipt helps you organize receipts, warranty papers, and important purchase details in one place.\n\nScan a receipt, import an image from your photo library, or add an image or PDF from Files. Add the details that matter: product name, merchant, amount, category, purchase date, warranty expirati",
+    "category": "Warranty / Receipt Tracking",
+    "tags": [
+      "receipt organizer",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/keep-receipt/id1458904227?uo=4",
+    "icon": "📋",
+    "rating": 4.7243,
+    "reviews": 1469,
+    "developer": "Nikola Panic"
+  },
+  {
+    "id": 18,
+    "name": "Habit Tracker - Daily Goals",
+    "tagline": "No ads & no subscription.\nHabit Tracker is an app designed to help you build pos...",
+    "description": "No ads & no subscription.\nHabit Tracker is an app designed to help you build positive habits and achieve your goals. Reminders, tracking statistics, habit analysis with charts, and motivation on your path to success - all in one app.\n\nUseful Features:\n\nTwo Types of Habits: Build good habits and elim",
+    "category": "Habit Tracking",
+    "tags": [
+      "daily routine tracker",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/habit-tracker-daily-goals/id6480042457?uo=4",
+    "icon": "✅",
+    "rating": 4.8547,
+    "reviews": 3682,
+    "developer": "Uniqo Lab."
+  },
+  {
+    "id": 19,
+    "name": "Pumping Work",
+    "tagline": "This app is for pumping mummies who insist on breast milk feedings for babies.\n\n...",
+    "description": "This app is for pumping mummies who insist on breast milk feedings for babies.\n\nYou can time the pumping, track the time, duration and amount of each pump, monitor the freezer stash and estimate the days to reach your goal.\n\nIt’s easy and effective to help you stress relief on ‘When did I pump last ",
+    "category": "New Parents",
+    "tags": [
+      "pumping tracker",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/pumping-work/id1163579500?uo=4",
+    "icon": "👶",
+    "rating": 4.62042,
+    "reviews": 764,
+    "developer": "LINKLINKS LTD"
+  },
+  {
+    "id": 20,
     "name": "Planner: Daily, Weekly Diary",
     "tagline": "Diary, Calendar, Organizer, Planner combines a notepad, planner, reminder, calen...",
     "description": "Diary, Calendar, Organizer, Planner combines a notepad, planner, reminder, calendar, habit tracker, and to-do list into one easy-to-use app for both your personal life and work. It replaces your traditional paper planner with a fully digital version, letting you effortlessly create and track your pl",
@@ -427,12 +315,12 @@
     ],
     "url": "https://apps.apple.com/us/app/planner-daily-weekly-diary/id1538190047?uo=4",
     "icon": "🔋",
-    "rating": 4.72356,
-    "reviews": 785,
+    "rating": 4.72391,
+    "reviews": 786,
     "developer": "Digital Legal Tech"
   },
   {
-    "id": 28,
+    "id": 21,
     "name": "CareConnect for Caregivers",
     "tagline": "A TIME SAVER FOR CAREGIVERS\n\nCareConnect helps you, a professional caregiver, re...",
     "description": "A TIME SAVER FOR CAREGIVERS\n\nCareConnect helps you, a professional caregiver, receive shifts from your agency that align with your schedule, your client preferences, and your commuting preferences.  Use CareConnect to request desired shifts, view your upcoming schedule, set your unavailability, get ",
@@ -443,364 +331,76 @@
     ],
     "url": "https://apps.apple.com/us/app/careconnect-for-caregivers/id1364337839?uo=4",
     "icon": "🤝",
-    "rating": 4.2725,
-    "reviews": 1699,
+    "rating": 4.27294,
+    "reviews": 1700,
     "developer": "Care Connect, LLC"
   },
   {
-    "id": 29,
-    "name": "FlareCare: IBS/IBD Gut Tracker",
-    "tagline": "FlareCare is a poop, food, and symptom tracker for Crohn's, ulcerative colitis, ...",
-    "description": "FlareCare is a poop, food, and symptom tracker for Crohn's, ulcerative colitis, and IBS. It keeps the record, so when your GI asks how the last three months have been, you have an answer.\n\nLOG IT IN SECONDS\n• Log a bowel movement in three taps: Bristol Stool Scale, urgency, blood, and pain\n• Add sym",
-    "category": "People with Chronic Illness",
-    "tags": [
-      "flare tracker",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/flarecare-ibs-ibd-gut-tracker/id6739485719?uo=4",
-    "icon": "💊",
-    "rating": 4.56643,
-    "reviews": 143,
-    "developer": "FlareCare LLC"
-  },
-  {
-    "id": 30,
-    "name": "Mileage Tracker App by TripLog",
-    "tagline": "Track your miles automatically completely free with TripLog! Whether you’re a gi...",
-    "description": "Track your miles automatically completely free with TripLog! Whether you’re a gig worker, freelancer, employee, or a manager of a team or company of any size, TripLog saves you time, helps maximize your tax deductions, and makes employee mileage reimbursement easier.\n\nUnlike other mileage trackers, ",
+    "id": 22,
+    "name": "hh2 Time Tracking",
+    "tagline": "Enter and code time for the entire crew all at once. Use custom approval paths t...",
+    "description": "Enter and code time for the entire crew all at once. Use custom approval paths to authorize time reports. Enter time anywhere, anytime, on any device.\n\nhh2 Time Tracking makes employee labor and equipment time management easy. Throw away pen and paper and spreadsheet timecards.\n\nhh2 Time Tracking in",
     "category": "Freelancers / Gig Workers",
     "tags": [
-      "contractor mileage",
+      "freelance time tracking",
       "iOS"
     ],
-    "url": "https://apps.apple.com/us/app/mileage-tracker-app-by-triplog/id585918522?uo=4",
+    "url": "https://apps.apple.com/us/app/hh2-time-tracking/id738821906?uo=4",
     "icon": "💼",
-    "rating": 4.53726,
-    "reviews": 4858,
-    "developer": "TripLog, Inc"
+    "rating": 4.602,
+    "reviews": 2103,
+    "developer": "Digital Business Integration"
   },
   {
-    "id": 31,
-    "name": "everyday - Habit Tracker",
-    "tagline": "\"Every day, it gets a little easier. But you gotta do it every day, that's the h...",
-    "description": "\"Every day, it gets a little easier. But you gotta do it every day, that's the hard part.\"\n\nSimple and beautiful habit tracker: Form new habits to achieve your goals\n\nDO IT EVERY DAY: Get disciplined. Doing it every day helps you form new habits, and habits are what make you reach your goals\n\nDON'T ",
-    "category": "Habit Tracking",
-    "tags": [
-      "habit tracker simple",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/everyday-habit-tracker/id1394150432?uo=4",
-    "icon": "✅",
-    "rating": 4.71171,
-    "reviews": 4572,
-    "developer": "Everyday Growth S.L."
-  },
-  {
-    "id": 32,
-    "name": "TruckDown Search",
-    "tagline": "TruckDown Search – Heavy-Duty Repair Made Simple\n\nTruckDown Search is the smart ...",
-    "description": "TruckDown Search – Heavy-Duty Repair Made Simple\n\nTruckDown Search is the smart way to find and manage heavy-duty truck repair, tire, and towing services—built to help fleets and owner-operators save time, reduce costs, improve repair quality, and stay up to date when it matters most.\n\nWith access t",
-    "category": "Truck Drivers / Delivery",
-    "tags": [
-      "hours of service trucking",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/truckdown-search/id925314748?uo=4",
-    "icon": "🚚",
-    "rating": 4.83333,
-    "reviews": 534,
-    "developer": "TruckDown Info International Inc."
-  },
-  {
-    "id": 33,
-    "name": "HappyPupper Dog Walker Tracker",
-    "tagline": "Ready to start walking or running with your Dog?  Lace up your shoes and start t...",
-    "description": "Ready to start walking or running with your Dog?  Lace up your shoes and start tracking your steps, distance, time, speed and other stats with the Happy Pupper Dog Walking app.\n\nHappy Pupper step counter tracking app is the perfect companion for you and your pets. Happy Pupper uses HealthKit to save",
-    "category": "Pet Owners",
-    "tags": [
-      "dog walk tracker",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/happypupper-dog-walker-tracker/id1434159700?uo=4",
-    "icon": "🐾",
-    "rating": 4.7,
-    "reviews": 860,
-    "developer": "ranknoodle LLc"
-  },
-  {
-    "id": 34,
-    "name": "Vendoo: A Seller’s Best Friend",
-    "tagline": "The #1 Crossposting App for Resellers\n\nMaximize your sales and streamline your r...",
-    "description": "The #1 Crossposting App for Resellers\n\nMaximize your sales and streamline your reselling business with Vendoo, the ultimate crossposting tool. List your items once, crosspost to 8 top marketplaces, and manage everything in one place. Instantly mark items as sold and keep your inventory up to date—al",
-    "category": "Thrifters / Vintage Shoppers",
-    "tags": [
-      "poshmark listing helper",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/vendoo-a-sellers-best-friend/id1612168777?uo=4",
-    "icon": "👗",
-    "rating": 4.51948,
-    "reviews": 2978,
-    "developer": "Vendoo Inc."
-  },
-  {
-    "id": 35,
-    "name": "Pill Reminder Medication Alarm",
-    "tagline": "Download today and enjoy the peace of mind that comes with never missing a dose ...",
-    "description": "Download today and enjoy the peace of mind that comes with never missing a dose again!\n\nWith our user-friendly interface, you can easily manage all of your medications in one place, ensuring that you never miss a dose again. Our app is perfect for anyone who struggles to take their medication on tim",
-    "category": "Caregivers for Elderly",
-    "tags": [
-      "medication reminder elderly",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/pill-reminder-medication-alarm/id863327251?uo=4",
-    "icon": "🤝",
-    "rating": 4.57802,
-    "reviews": 4441,
-    "developer": "Aplicativos Legais"
-  },
-  {
-    "id": 36,
-    "name": "Expense Keep: Envelope Budget",
-    "tagline": "Expense Keep is the simplest and quickest way to track your expenses. It will sa...",
-    "description": "Expense Keep is the simplest and quickest way to track your expenses. It will save you money and improve your financial health.\n\nExpense Keep has been downloaded over 500,000 times and ranked top 5 Finance app in 33 countries.\n\n\"This is exactly what I was looking for. It has cut my spending tremendo",
-    "category": "Subscription Tracking",
-    "tags": [
-      "recurring expense tracker",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/expense-keep-envelope-budget/id601885495?uo=4",
-    "icon": "💳",
-    "rating": 4.36752,
-    "reviews": 1687,
-    "developer": "Tayson Nguyen"
-  },
-  {
-    "id": 37,
-    "name": "The Recipe Box To Go",
-    "tagline": "Everything you love about The Recipe Box has been lovingly frosted with swirls o...",
-    "description": "Everything you love about The Recipe Box has been lovingly frosted with swirls of vanilla mirror glaze and dark chocolate ganache, making every pixel glisten. The joy of cooking with our app is infectious, bringing smiles and delight to host and guest alike. We curated every mint sprig and dollop of",
-    "category": "Home Brewers / Cocktail Enthusiasts",
-    "tags": [
-      "homebrew recipe app",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/the-recipe-box-to-go/id474274646?uo=4",
-    "icon": "🍺",
-    "rating": 4.47581,
-    "reviews": 1158,
-    "developer": "Kathleen Tafel"
-  },
-  {
-    "id": 38,
-    "name": "Tab - The simple bill splitter",
-    "tagline": "Tab is the simple way to split a bill amongst friends. Snap a pic of the receipt...",
-    "description": "Tab is the simple way to split a bill amongst friends. Snap a pic of the receipt and tap your items to claim them. Tax and tip are calculated for you. No more back-of-the-napkin algebra or typing in prices by hand!\nHere’s how it works:\n\n- Take a picture of your itemized receipt. Tab automatically de",
-    "category": "Bill Splitting",
-    "tags": [
-      "bill splitter app",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/tab-the-simple-bill-splitter/id595068606?uo=4",
-    "icon": "🧾",
-    "rating": 4.21601,
-    "reviews": 1162,
-    "developer": "bring10, LLC"
-  },
-  {
-    "id": 39,
-    "name": "Penske Driver",
-    "tagline": "Penske Driver™ is a free app, providing drivers with the tools to complete their...",
-    "description": "Penske Driver™ is a free app, providing drivers with the tools to complete their daily tasks, and keep them complaint with the electronic logging device (ELD) mandate when in Penske rental trucks. The Penske Driver app enables truck drivers to:\n\n·         Log Hours of Service (HOS) in Penske rental ",
-    "category": "Truck Drivers / Delivery",
-    "tags": [
-      "hours of service trucking",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/penske-driver/id1161785271?uo=4",
-    "icon": "🚚",
-    "rating": 4.20244,
-    "reviews": 2628,
-    "developer": "Penske Truck Leasing Co. L.P"
-  },
-  {
-    "id": 40,
-    "name": "Bluon HVAC",
-    "tagline": "Bluon provides the technical information and support to tackle any job in HVAC-R...",
-    "description": "Bluon provides the technical information and support to tackle any job in HVAC-R and plumbing.\n\nScan or search for any unit to find the documentation on over 35,000,000+ HVAC models across virtual every brand. Instantly access the key model specs, age/warranty, manuals, original parts, part specs, a",
-    "category": "Home Maintenance",
-    "tags": [
-      "hvac filter reminder",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/bluon-hvac/id1357521880?uo=4",
-    "icon": "🔧",
-    "rating": 4.77027,
-    "reviews": 4453,
-    "developer": "Bluon, Inc."
-  },
-  {
-    "id": 41,
-    "name": "Atly – Know where to go",
-    "tagline": "Find the right place, faster.\n\nAtly helps you discover restaurants, cafes, bars,...",
-    "description": "Find the right place, faster.\n\nAtly helps you discover restaurants, cafes, bars, and everyday spots that actually fit what you need: gluten-free dining, dog-friendly cafes, work-friendly places, romantic restaurants, great coffee, and more.\n\nSearch the way you think:\n• A celiac-friendly brunch spot ",
-    "category": "Food Sensitivities / Allergies",
-    "tags": [
-      "gluten free finder",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/atly-know-where-to-go/id1449597018?uo=4",
-    "icon": "🥜",
-    "rating": 4.58012,
-    "reviews": 493,
-    "developer": "STEPS Ltd."
-  },
-  {
-    "id": 42,
-    "name": "Gratitude Jar",
-    "tagline": "Adopting a grateful attitude is one of the most powerful things you can do to cr...",
-    "description": "Adopting a grateful attitude is one of the most powerful things you can do to create positive changes within your life. Gratitude has the power to energize, the power to heal and the power to bring hope. Research has shown that practicing gratitude regularly can help boost feelings of happiness and ",
-    "category": "Journaling / Bullet Journaling",
-    "tags": [
-      "gratitude journal app",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/gratitude-jar/id1592919960?uo=4",
-    "icon": "📔",
-    "rating": 4.8806,
-    "reviews": 402,
-    "developer": "Karen Chan"
-  },
-  {
-    "id": 43,
-    "name": "Split – Pay Together",
-    "tagline": "Split Mobile - The Modern Way to Split Anything\n\nTired of chasing friends for pa...",
-    "description": "Split Mobile - The Modern Way to Split Anything\n\nTired of chasing friends for payments or figuring out who owes what?\nSplit Mobile is the easiest way to split bills, track shared expenses, and collect payments instantly. Whether you’re splitting rent, dinner, drinks, groceries, concert tickets, or a",
-    "category": "Roommates / Shared Living",
-    "tags": [
-      "rent split calculator",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/split-pay-together/id6753594526?uo=4",
-    "icon": "🏠",
-    "rating": 4.68869,
-    "reviews": 893,
-    "developer": "Split Mobile Inc."
-  },
-  {
-    "id": 44,
-    "name": "MYDUTY - Nurse Calendar",
-    "tagline": "Say hello to MYDUTY, your new best friend for managing your nursing schedule!\n- ...",
-    "description": "Say hello to MYDUTY, your new best friend for managing your nursing schedule!\n- What makes MYDUTY special? -\n\n\n1. Effortlessly manage and view your duty calendar in a beautifully designed interface\n\n2. Share your schedule with colleagues in just a few taps\n\n3. Glance at your upcoming shifts with our",
-    "category": "Nurses / Healthcare Shift Workers",
-    "tags": [
-      "nurse schedule app",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/myduty-nurse-calendar/id990247742?uo=4",
-    "icon": "🏥",
-    "rating": 4.81738,
-    "reviews": 1150,
-    "developer": "4wheels"
-  },
-  {
-    "id": 45,
-    "name": "Visible: Pacing for illness",
-    "tagline": "Do you live with an energy-limiting health condition? Join over 250,000+ people ...",
-    "description": "Do you live with an energy-limiting health condition? Join over 250,000+ people with Long Covid, ME/CFS, POTS, Fibromyalgia, chronic fatigue and more who are improving their pacing with Visible.\n\nGet more from the energy you have. Pacing (balancing activity and rest) is one of the best ways to live ",
+    "id": 23,
+    "name": "MedManage Daily Medication Log",
+    "tagline": "Use MedManage to help log and manage your medications, or help take care of your...",
+    "description": "Use MedManage to help log and manage your medications, or help take care of your family members.\n\nMedManage has a wide range of uses including monitoring chronic diseases, elder and geriatric care management, birth control reminders, and even to help monitor opioid and other potential dangerous subs",
     "category": "People with Chronic Illness",
     "tags": [
-      "symptom tracker app",
+      "medication log chronic",
       "iOS"
     ],
-    "url": "https://apps.apple.com/us/app/visible-pacing-for-illness/id1624474919?uo=4",
+    "url": "https://apps.apple.com/us/app/medmanage-daily-medication-log/id1352800344?uo=4",
     "icon": "💊",
-    "rating": 4.76691,
-    "reviews": 3814,
-    "developer": "Visible Health Inc. (US)"
+    "rating": 4.17717,
+    "reviews": 254,
+    "developer": "Medidex Inc."
   },
   {
-    "id": 46,
-    "name": "Incidents+",
-    "tagline": "Report office referrals, minor incidents, tardies, and merits; schedule and foll...",
-    "description": "Report office referrals, minor incidents, tardies, and merits; schedule and follow through with consequences; and troubleshoot student conduct.\n\n---\n\nIncidents+ replaces your referral process with a modern, efficient workflow that gives you time back to reinvest in school climate and delivers the re",
-    "category": "Teachers / Tutors",
+    "id": 24,
+    "name": "SongSheet Pro: Setlist helper",
+    "tagline": "Lose the heavy binder. SongSheet Pro turns your iPad or iPhone into a stage-read...",
+    "description": "Lose the heavy binder. SongSheet Pro turns your iPad or iPhone into a stage-ready songbook: chord charts you can read at a glance, setlists ready for every gig or service, and any song in any key with one tap.\n\nBuilt for guitarists, keyboard players, singers, bands, worship teams and music teachers,",
+    "category": "Musicians / DJs",
     "tags": [
-      "student behavior tracker",
+      "setlist maker",
       "iOS"
     ],
-    "url": "https://apps.apple.com/us/app/incidents/id1446924584?uo=4",
-    "icon": "📚",
-    "rating": 4.88454,
-    "reviews": 485,
-    "developer": "EducatorsHandbook.com"
+    "url": "https://apps.apple.com/us/app/songsheet-pro-setlist-helper/id581094194?uo=4",
+    "icon": "🎵",
+    "rating": 4.7177,
+    "reviews": 2763,
+    "developer": "Ghostdust"
   },
   {
-    "id": 47,
-    "name": "To Do Reminder with Alarm",
-    "tagline": "To Do Reminder\n“Make life easier”\n\nMemory like a sieve? Now there’s no need to r...",
-    "description": "To Do Reminder\n“Make life easier”\n\nMemory like a sieve? Now there’s no need to remember all those things you have to do, because To Do Reminder can do that for you! It’s quick and easy to use; you can set a task in the reminder list in mere seconds.\n\n- Easy and quick to set reminders\n- Set a one-off",
-    "category": "Medication Management",
+    "id": 25,
+    "name": "Medela Family - Breast Feeding",
+    "tagline": "Winner of the Best Baby App of 2022 (Baby Innovation Awards).\nSilver Winner for ...",
+    "description": "Winner of the Best Baby App of 2022 (Baby Innovation Awards).\nSilver Winner for Best Native Mobile App at the 2021 eHealthcare Leadership Awards.\nWinner of the 2022 Social Media and Digital Awards in the Mobile app category.\n\nMedela Family™ is the personal helper for pregnant and breastfeeding moms ",
+    "category": "New Parents",
     "tags": [
-      "refill reminder app",
+      "pumping tracker",
       "iOS"
     ],
-    "url": "https://apps.apple.com/us/app/to-do-reminder-with-alarm/id733049800?uo=4",
-    "icon": "💉",
-    "rating": 4.58373,
-    "reviews": 2753,
-    "developer": "Balpreet Patil"
+    "url": "https://apps.apple.com/us/app/medela-family-breast-feeding/id909275386?uo=4",
+    "icon": "👶",
+    "rating": 4.27201,
+    "reviews": 4919,
+    "developer": "Medela AG"
   },
   {
-    "id": 48,
-    "name": "DogLog - Track your dog’s life",
-    "tagline": "DogLog is an easy-to-use pet care app that makes pet ownership less stressful. I...",
-    "description": "DogLog is an easy-to-use pet care app that makes pet ownership less stressful. It helps dog owners track their pet’s health, coordinates daily pet-related tasks, and lots more! DogLog is great for single pet parents and for families and has been downloaded by +100,000 pet owners.\n\nPUPPY OWNERS\n1) Tr",
-    "category": "Pet Owners",
-    "tags": [
-      "dog walk tracker",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/doglog-track-your-dogs-life/id1229529595?uo=4",
-    "icon": "🐾",
-    "rating": 4.78602,
-    "reviews": 1402,
-    "developer": "DogLog"
-  },
-  {
-    "id": 49,
-    "name": "Daily Habit & Routine Tracker",
-    "tagline": "Creating healthy habits is easy! Improve yourself with the help of a habit track...",
-    "description": "Creating healthy habits is easy! Improve yourself with the help of a habit tracker.\n\nDo you often plan ambitious goals, only to give up later? Have you tried repeatedly to introduce healthy habits into your life, but stop working on yourself after only a few days? Now, you can change your life for t",
-    "category": "Habit Tracking",
-    "tags": [
-      "daily routine tracker",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/daily-habit-routine-tracker/id1477345602?uo=4",
-    "icon": "✅",
-    "rating": 4.64048,
-    "reviews": 4684,
-    "developer": "CREATIVE TECHNOLOGIES LLC"
-  },
-  {
-    "id": 50,
-    "name": "Expense Tracker & Manager",
-    "tagline": "Expense tracker - Money management made simple.\n\nIf you are looking for a compli...",
-    "description": "Expense tracker - Money management made simple.\n\nIf you are looking for a complicated money management application that promises you to do everything you ever wanted, then you have to keep looking because this app is not for you. This expense tracker & manager promises to be a very simple, intuitive",
-    "category": "Bill Splitting",
-    "tags": [
-      "group expense tracker",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/expense-tracker-manager/id1127767681?uo=4",
-    "icon": "🧾",
-    "rating": 4.60454,
-    "reviews": 483,
-    "developer": "Alin Sorin Cuc"
-  },
-  {
-    "id": 51,
+    "id": 26,
     "name": "FilterFresh",
     "tagline": "When did you last change your filter? Most people don't know.\n\nFilter maintenanc...",
     "description": "When did you last change your filter? Most people don't know.\n\nFilter maintenance is a chore most people forget about, to the detriment of their homes, appliances, and more. \n\nLet FilterFresh be your filter guardian angel!\n\nSimply tell FilterFresh about your filters: HVAC, water, air purifier, humid",
@@ -816,71 +416,23 @@
     "developer": "Hawk iMedia"
   },
   {
-    "id": 52,
-    "name": "TrueNorth Trucking Load Board",
-    "tagline": "With access to 100,000+ daily loads from hundreds of brokers, unlimited free sea...",
-    "description": "With access to 100,000+ daily loads from hundreds of brokers, unlimited free searches, and full rate transparency, finding your next haul has never been easier. \n\nTrueNorth App Highlights:\n- Search 100,000+ Loads Daily: Access an extensive, nationwide network of trusted brokers and premium freight o",
-    "category": "Truck Drivers / Delivery",
+    "id": 27,
+    "name": "MYDUTY - Nurse Calendar",
+    "tagline": "Say hello to MYDUTY, your new best friend for managing your nursing schedule!\n- ...",
+    "description": "Say hello to MYDUTY, your new best friend for managing your nursing schedule!\n- What makes MYDUTY special? -\n\n\n1. Effortlessly manage and view your duty calendar in a beautifully designed interface\n\n2. Share your schedule with colleagues in just a few taps\n\n3. Glance at your upcoming shifts with our",
+    "category": "Nurses / Healthcare Shift Workers",
     "tags": [
-      "hours of service trucking",
+      "nurse schedule app",
       "iOS"
     ],
-    "url": "https://apps.apple.com/us/app/truenorth-trucking-load-board/id1616543983?uo=4",
-    "icon": "🚚",
-    "rating": 4.86258,
-    "reviews": 604,
-    "developer": "TrueNorth Technologies Inc"
+    "url": "https://apps.apple.com/us/app/myduty-nurse-calendar/id990247742?uo=4",
+    "icon": "🏥",
+    "rating": 4.81738,
+    "reviews": 1150,
+    "developer": "4wheels"
   },
   {
-    "id": 53,
-    "name": "Hours & Pay Tracker: atWork",
-    "tagline": "Easily track your work hours, overtime, and earnings with atWork — the simple ti...",
-    "description": "Easily track your work hours, overtime, and earnings with atWork — the simple time tracker and timesheet app for freelancers, contractors, and hourly employees. See where your time goes, how much you’ve earned, and manage jobs, shifts, and clients all in one place. Create custom timesheets with all ",
-    "category": "Freelancers / Gig Workers",
-    "tags": [
-      "freelance time tracking",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/hours-pay-tracker-atwork/id857189697?uo=4",
-    "icon": "💼",
-    "rating": 4.7478,
-    "reviews": 3858,
-    "developer": "Sergej Steinbach"
-  },
-  {
-    "id": 54,
-    "name": "Battery HD+",
-    "tagline": "This is the perfect battery monitor for your phone or tablet. It is simple, beau...",
-    "description": "This is the perfect battery monitor for your phone or tablet. It is simple, beautiful and can be calibrated specially for your device.\n\n- Widget\n- Charge Alerts\n- Usage chart\n\nInstantly know how many hours you have left for: \n- Listening to music \n- Watching video\n- Talking on the phone\n- Internet B",
-    "category": "Introverts",
-    "tags": [
-      "social battery tracker",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/battery-hd/id331453283?uo=4",
-    "icon": "🔋",
-    "rating": 4.44818,
-    "reviews": 2769,
-    "developer": "smalltech sarl"
-  },
-  {
-    "id": 55,
-    "name": "Receipt Scanner・Track Expenses",
-    "tagline": "Scan receipts and create expense reports to track your business and personal acc...",
-    "description": "Scan receipts and create expense reports to track your business and personal accounting. Our receipt scanner app uses OCR technology for smart receipts scanning to increase the speed and accuracy of your financial recordings.\n\nKey features:\n• Automatic receipt scanning\n• Snap a photo of any receipt ",
-    "category": "Freelancers / Gig Workers",
-    "tags": [
-      "self employed expense",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/receipt-scanner-track-expenses/id1550270774?uo=4",
-    "icon": "💼",
-    "rating": 4.62455,
-    "reviews": 3862,
-    "developer": "Saldo Apps Inc."
-  },
-  {
-    "id": 56,
+    "id": 28,
     "name": "Pill Buddy: Cute Med Reminders",
     "tagline": "A cute mascot that reminds you to take your medications & supplements on time. B...",
     "description": "A cute mascot that reminds you to take your medications & supplements on time. But watch out: he gets increasingly annoying if you miss a dose!\n\nPill Buddy is a fun, friendly pill tracker that helps build healthy habits through gentle reminders, playful rewards, and a mascot that actually cares. Ins",
@@ -891,44 +443,12 @@
     ],
     "url": "https://apps.apple.com/us/app/pill-buddy-cute-med-reminders/id6742357512?uo=4",
     "icon": "💉",
-    "rating": 4.88838,
-    "reviews": 2401,
+    "rating": 4.88852,
+    "reviews": 2422,
     "developer": "Kai Loh"
   },
   {
-    "id": 57,
-    "name": "Livble - Split your rent",
-    "tagline": "Use Livble and pay rent throughout the month in flexible installments",
-    "description": "Use Livble and pay rent throughout the month in flexible installments",
-    "category": "Roommates / Shared Living",
-    "tags": [
-      "rent split calculator",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/livble-split-your-rent/id1620907639?uo=4",
-    "icon": "🏠",
-    "rating": 4.63476,
-    "reviews": 3814,
-    "developer": "Lvble Inc"
-  },
-  {
-    "id": 58,
-    "name": "Pocket Pharmacist",
-    "tagline": "\"Pocket Pharmacist feels like you're talking to a live pharmacist versus reading...",
-    "description": "\"Pocket Pharmacist feels like you're talking to a live pharmacist versus reading through an encyclopedia!\"\n\nDownload now for a free trial.  Not impressed?  Simply unsubscribe and walk away without paying a dime (during the 1-week free trial period).\n\nDRUG INFORMATION\n∙ Drug summaries are curated and",
-    "category": "Medication Management",
-    "tags": [
-      "drug interaction checker",
-      "iOS"
-    ],
-    "url": "https://apps.apple.com/us/app/pocket-pharmacist/id387365379?uo=4",
-    "icon": "💉",
-    "rating": 4.71509,
-    "reviews": 3889,
-    "developer": "Danike, Inc."
-  },
-  {
-    "id": 59,
+    "id": 29,
     "name": "Planboard",
     "tagline": "Plan lessons on the go in an easy-to-use editor with curriculum standards and at...",
     "description": "Plan lessons on the go in an easy-to-use editor with curriculum standards and attachments. Planboard organizes your lessons, subjects, and semesters in a beautiful timetable that is with you everywhere. \n\nJoin over 250,000 teachers around the world who are already using Planboard to cut down their c",
@@ -944,19 +464,499 @@
     "developer": "PowerSchool Group LLC"
   },
   {
-    "id": 60,
-    "name": "Weple Money: Expense Tracker",
-    "tagline": "Weple Money – The Easiest & Most Simple Expense Tracker\n\nLoved by users worldwid...",
-    "description": "Weple Money – The Easiest & Most Simple Expense Tracker\n\nLoved by users worldwide – 4.8 out of 5 based on 230,000+ reviews.\nStart your financial journey with Weple Money today!\n\nManaging everything in real life automatically is still impossible.\nThat’s why many people feel that keeping a budget is d",
-    "category": "Subscription Tracking",
+    "id": 30,
+    "name": "Daily Meal Planner",
+    "tagline": "Let Daily Meal Planner take care of your daily menu.\nSimple and easy to understa...",
+    "description": "Let Daily Meal Planner take care of your daily menu.\nSimple and easy to understand, with only the necessary functions.\nYou can easily create your daily menu.\n\n--------------------\nFeatures\n--------------------\n- Create a menu for each day.\n- A calendar allows you to check the entire month's menu at ",
+    "category": "Meal Preppers",
     "tags": [
-      "recurring expense tracker",
+      "meal prep planner",
       "iOS"
     ],
-    "url": "https://apps.apple.com/us/app/weple-money-expense-tracker/id467936485?uo=4",
-    "icon": "💳",
-    "rating": 4.85228,
-    "reviews": 3757,
-    "developer": "bumblebee"
+    "url": "https://apps.apple.com/us/app/daily-meal-planner/id1612213187?uo=4",
+    "icon": "🥗",
+    "rating": 4.8563,
+    "reviews": 1886,
+    "developer": "Futasaji LLC"
+  },
+  {
+    "id": 31,
+    "name": "Tonic Music",
+    "tagline": "Share your music! Tonic is a free app that transforms the way you practice. Welc...",
+    "description": "Share your music! Tonic is a free app that transforms the way you practice. Welcome to a safe space for all musicians to play and learn together.\n\n• Play With An Audience: Open live studios and stream your audio as you practice for more motivation. \n\n• Track Your Progress: Keep a record of your prac",
+    "category": "Musicians / DJs",
+    "tags": [
+      "music practice tracker",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/tonic-music/id1565693172?uo=4",
+    "icon": "🎵",
+    "rating": 4.78571,
+    "reviews": 2548,
+    "developer": "Pocket Conservatory, Inc"
+  },
+  {
+    "id": 32,
+    "name": "Receipt Scanner・Track Expenses",
+    "tagline": "Scan receipts and create expense reports to track your business and personal acc...",
+    "description": "Scan receipts and create expense reports to track your business and personal accounting. Our receipt scanner app uses OCR technology for smart receipts scanning to increase the speed and accuracy of your financial recordings.\n\nKey features:\n• Automatic receipt scanning\n• Snap a photo of any receipt ",
+    "category": "Freelancers / Gig Workers",
+    "tags": [
+      "self employed expense",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/receipt-scanner-track-expenses/id1550270774?uo=4",
+    "icon": "💼",
+    "rating": 4.62435,
+    "reviews": 3860,
+    "developer": "Saldo Apps Inc."
+  },
+  {
+    "id": 33,
+    "name": "Thriftmap: Find Thrift Stores",
+    "tagline": "Stop digging through the wrong racks. \n\nThriftmap is the ultimate discovery tool...",
+    "description": "Stop digging through the wrong racks. \n\nThriftmap is the ultimate discovery tool for sustainable fashion, vintage furniture, and hidden flea market gems in your city.\n\nWhether you are looking for curated vintage boutiques, massive weekend flea markets, or local charity thrift shops, Thriftmap aggreg",
+    "category": "Thrifters / Vintage Shoppers",
+    "tags": [
+      "thrift store finder",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/thriftmap-find-thrift-stores/id6782723985?uo=4",
+    "icon": "👗",
+    "rating": 4.43709,
+    "reviews": 302,
+    "developer": "PlatePal"
+  },
+  {
+    "id": 34,
+    "name": "Remind Me: ToDo reminder",
+    "tagline": "Remind Me is a minimal reminder.\nThis app UI might be easy for Mac reminder user...",
+    "description": "Remind Me is a minimal reminder.\nThis app UI might be easy for Mac reminder users.\n\nRemind them to remind you of a forgotten schedule.  \nYou can add a task or an appointment to an app and have it notify your device at the date and time you want to remember. For example, it's like sending yourself a ",
+    "category": "Warranty / Receipt Tracking",
+    "tags": [
+      "return reminder app",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/remind-me-todo-reminder/id1232651315?uo=4",
+    "icon": "📋",
+    "rating": 4.46688,
+    "reviews": 2461,
+    "developer": "Yuma Ikeda"
+  },
+  {
+    "id": 35,
+    "name": "NeatEat Recipes & Meal Planner",
+    "tagline": "Plan your meals, keep your food budget in view, and know what to buy.\n\nChoose yo...",
+    "description": "Plan your meals, keep your food budget in view, and know what to buy.\n\nChoose your supermarket and weekly budget. NeatEat builds a week of everyday meals and a priced shopping list around them.\n\nWITH NEATEAT PREMIUM\n• Get weekly meal plans built around your food budget.\n• Shop with a smart grocery l",
+    "category": "Meal Preppers",
+    "tags": [
+      "macro meal planner",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/neateat-recipes-meal-planner/id6783742855?uo=4",
+    "icon": "🥗",
+    "rating": 4.66836,
+    "reviews": 1966,
+    "developer": "Streamline Merch LLC"
+  },
+  {
+    "id": 36,
+    "name": "CareGiver by John Hancock",
+    "tagline": "The John Hancock CareGiver App provides approved independent caregivers a fast, ...",
+    "description": "The John Hancock CareGiver App provides approved independent caregivers a fast, convenient and paperless way to submit care sessions for services provided to John Hancock Long-term care insureds with active claims.\n \nThe CareGiver App allows you to:\n·         Manage care visits online\n·         Subm",
+    "category": "Caregivers for Elderly",
+    "tags": [
+      "caregiver schedule app",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/caregiver-by-john-hancock/id1451631772?uo=4",
+    "icon": "🤝",
+    "rating": 4.48759,
+    "reviews": 1128,
+    "developer": "John Hancock"
+  },
+  {
+    "id": 37,
+    "name": "Baby Milestone Tracker Sprouty",
+    "tagline": "Sprouty is your companion through the tough and lovely moments of parenting. Und...",
+    "description": "Sprouty is your companion through the tough and lovely moments of parenting. Understand your baby's leaps, find your rhythm with sleep and feeding, and feel more confident and supported along the way.\n\nTrusted by 3.000.000+ moms and dads.\n\nBABY LEAPS CALENDAR\nBe ready for your baby's next leap and u",
+    "category": "New Parents",
+    "tags": [
+      "baby milestone tracker",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/baby-milestone-tracker-sprouty/id1662980687?uo=4",
+    "icon": "👶",
+    "rating": 4.76028,
+    "reviews": 1727,
+    "developer": "Sprouty ltd"
+  },
+  {
+    "id": 38,
+    "name": "eezy: your mood driven planner",
+    "tagline": "“Hey eezy, what’s the plan today?”\n\neezy is your smart personal assistant, tailo...",
+    "description": "“Hey eezy, what’s the plan today?”\n\neezy is your smart personal assistant, tailoring recommendations to you and your current mood. Using ground-breaking artificial intelligence, eezy plans out your entire day, recommending activities based on your personality, how you’re feeling, and where you are.\n",
+    "category": "Introverts",
+    "tags": [
+      "introvert planner",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/eezy-your-mood-driven-planner/id1221854425?uo=4",
+    "icon": "🔋",
+    "rating": 4.61315,
+    "reviews": 517,
+    "developer": "eezylife Inc."
+  },
+  {
+    "id": 39,
+    "name": "Expense manager -Money tracker",
+    "tagline": "Application that helps you manage and track your daily expenses.\n\nDesigned to be...",
+    "description": "Application that helps you manage and track your daily expenses.\n\nDesigned to be simple and intuitive, this expense tracker app will help you manage, report and always be aware of what is happening in your own wallet. A great budget manager tool for everyone who is concerned about their spending.\nCl",
+    "category": "Bill Splitting",
+    "tags": [
+      "group expense tracker",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/expense-manager-money-tracker/id1104167285?uo=4",
+    "icon": "🧾",
+    "rating": 4.60727,
+    "reviews": 275,
+    "developer": "Larisa Maria Berce"
+  },
+  {
+    "id": 40,
+    "name": "Home Packing- Organizer games",
+    "tagline": "Home Packing is a lovely house design organization game. \nRedecorate the whole r...",
+    "description": "Home Packing is a lovely house design organization game. \nRedecorate the whole room and design your adorable life!\n﻿\nChipped walls, outdated furniture, dirty carpets, and an empty fridge, what a mess in this house! As a great room planner, begin the Redecorate project now to save your adorable home!",
+    "category": "Board Game Collectors",
+    "tags": [
+      "game night organizer",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/home-packing-organizer-games/id1670815805?uo=4",
+    "icon": "🎲",
+    "rating": 4.67554,
+    "reviews": 3307,
+    "developer": "Shinrays Games"
+  },
+  {
+    "id": 41,
+    "name": "RE.minder",
+    "tagline": "What could be kinder than a friendly reminder?\n\nIs your to-do list full of to-di...",
+    "description": "What could be kinder than a friendly reminder?\n\nIs your to-do list full of to-didn'ts? You meant to get to them. You really did. But a list can't tap you on the shoulder at 3:47 PM. RE.minder can.\n\nRE.minder isn't about getting organized — it's about getting things done on time. Set a reminder in as",
+    "category": "Warranty / Receipt Tracking",
+    "tags": [
+      "return reminder app",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/re-minder/id395529341?uo=4",
+    "icon": "📋",
+    "rating": 4.70241,
+    "reviews": 830,
+    "developer": "postmechanical, LLC"
+  },
+  {
+    "id": 42,
+    "name": "Medication tracker & reminders",
+    "tagline": "An easy-to-use, simple place for all your medication wherever you go.\n\nKeep trac...",
+    "description": "An easy-to-use, simple place for all your medication wherever you go.\n\nKeep track of all your medication, get reminders for when to take it and view all the times you took it.\n\nAll feedback is welcome so if you have any ideas, bugs or just want to get in touch reach out to us at support@supratude.co",
+    "category": "People with Chronic Illness",
+    "tags": [
+      "medication log chronic",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/medication-tracker-reminders/id1464881979?uo=4",
+    "icon": "💊",
+    "rating": 4.6636,
+    "reviews": 544,
+    "developer": "Supratude Limited"
+  },
+  {
+    "id": 43,
+    "name": "QuickReceipts Smart Scanner",
+    "tagline": "Reimagine the way you collect and track your receipts. Introducing QuickReceipts...",
+    "description": "Reimagine the way you collect and track your receipts. Introducing QuickReceipts, a mobile app designed to help you collect both your paper and email receipts. \n\nQuickReceipts is the only receipt tracking app that allows you to seamlessly scan your paper receipts and automatically import email recei",
+    "category": "Bill Splitting",
+    "tags": [
+      "receipt scanner split",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/quickreceipts-smart-scanner/id1484095338?uo=4",
+    "icon": "🧾",
+    "rating": 4.80793,
+    "reviews": 1817,
+    "developer": "QuickReceipts, Inc."
+  },
+  {
+    "id": 44,
+    "name": "Daily Habit & Routine Tracker",
+    "tagline": "Creating healthy habits is easy! Improve yourself with the help of a habit track...",
+    "description": "Creating healthy habits is easy! Improve yourself with the help of a habit tracker.\n\nDo you often plan ambitious goals, only to give up later? Have you tried repeatedly to introduce healthy habits into your life, but stop working on yourself after only a few days? Now, you can change your life for t",
+    "category": "Habit Tracking",
+    "tags": [
+      "daily routine tracker",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/daily-habit-routine-tracker/id1477345602?uo=4",
+    "icon": "✅",
+    "rating": 4.64048,
+    "reviews": 4684,
+    "developer": "CREATIVE TECHNOLOGIES LLC"
+  },
+  {
+    "id": 45,
+    "name": "ENCOMPASS® ELD",
+    "tagline": "The J. J. Keller® Encompass® ELD app is the industry’s most simple, flexible and...",
+    "description": "The J. J. Keller® Encompass® ELD app is the industry’s most simple, flexible and affordable driver electronic log. Formerly known as KellerMobile, this patented ELD mandate-compliant solution is used by commercial motor vehicle drivers to electronically capture hours-of-service duty status informati",
+    "category": "Truck Drivers / Delivery",
+    "tags": [
+      "hours of service trucking",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/encompass-eld/id684247624?uo=4",
+    "icon": "🚚",
+    "rating": 4.02378,
+    "reviews": 925,
+    "developer": "J. J. Keller & Associates, Inc."
+  },
+  {
+    "id": 46,
+    "name": "Server Pal: Tip Tracker",
+    "tagline": "Are you tired of using pen and paper to track your tips manually? Looking for an...",
+    "description": "Are you tired of using pen and paper to track your tips manually? Looking for an accurate way to figure out how much you're really making in tips?\n\nWith Server Pal, tracking your income has never been easier. Easily track your cash and credit tips, figure out your average hourly pay, know how much y",
+    "category": "Servers / Bartenders / Hospitality",
+    "tags": [
+      "tip tracker",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/server-pal-tip-tracker/id1619187216?uo=4",
+    "icon": "🍽️",
+    "rating": 4.86767,
+    "reviews": 801,
+    "developer": "Maervince Gonzales"
+  },
+  {
+    "id": 47,
+    "name": "DogLog - Track your dog’s life",
+    "tagline": "DogLog is an easy-to-use pet care app that makes pet ownership less stressful. I...",
+    "description": "DogLog is an easy-to-use pet care app that makes pet ownership less stressful. It helps dog owners track their pet’s health, coordinates daily pet-related tasks, and lots more! DogLog is great for single pet parents and for families and has been downloaded by +100,000 pet owners.\n\nPUPPY OWNERS\n1) Tr",
+    "category": "Pet Owners",
+    "tags": [
+      "dog walk tracker",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/doglog-track-your-dogs-life/id1229529595?uo=4",
+    "icon": "🐾",
+    "rating": 4.78602,
+    "reviews": 1402,
+    "developer": "DogLog"
+  },
+  {
+    "id": 48,
+    "name": "HappyPupper Dog Walker Tracker",
+    "tagline": "Ready to start walking or running with your Dog?  Lace up your shoes and start t...",
+    "description": "Ready to start walking or running with your Dog?  Lace up your shoes and start tracking your steps, distance, time, speed and other stats with the Happy Pupper Dog Walking app.\n\nHappy Pupper step counter tracking app is the perfect companion for you and your pets. Happy Pupper uses HealthKit to save",
+    "category": "Pet Owners",
+    "tags": [
+      "dog walk tracker",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/happypupper-dog-walker-tracker/id1434159700?uo=4",
+    "icon": "🐾",
+    "rating": 4.69222,
+    "reviews": 861,
+    "developer": "ranknoodle LLc"
+  },
+  {
+    "id": 49,
+    "name": "Gas Station 2: Highway Service",
+    "tagline": "Buckle up and get ready for the trip of your life! When you cruise on an open hi...",
+    "description": "Buckle up and get ready for the trip of your life! When you cruise on an open highway, the safety and convenience of your trip depend on the services provided along the road. This is a game that lets you explore them!\n\nFEATURES:\n▶ IMPRESSIVE CAR COLLECTION: 15 Awesome Cars with varying mission objec",
+    "category": "Truck Drivers / Delivery",
+    "tags": [
+      "hours of service trucking",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/gas-station-2-highway-service/id1255123642?uo=4",
+    "icon": "🚚",
+    "rating": 4.38571,
+    "reviews": 3736,
+    "developer": "Play With Games Ltd"
+  },
+  {
+    "id": 50,
+    "name": "Gamestar+ App&Play",
+    "tagline": "Gamestar’s App&Play Appcessory for Imagination Gaming’s Deal or No Deal Board Ga...",
+    "description": "Gamestar’s App&Play Appcessory for Imagination Gaming’s Deal or No Deal Board Game, Family Fortunes Board Game (UK), and Supermarket Sweep Board Game (UK). Additionally, we’ve created Feud Masters and Grocery Run for support of some classic board games. \n\nTake your TV gameshow board games to the nex",
+    "category": "Board Game Collectors",
+    "tags": [
+      "BGG app",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/gamestar-app-play/id1525337914?uo=4",
+    "icon": "🎲",
+    "rating": 4.19587,
+    "reviews": 3002,
+    "developer": "Gamestar Gaming Inc"
+  },
+  {
+    "id": 51,
+    "name": "Brew Meister: Track Your Beer",
+    "tagline": "BREW SMARTER. TRACK FERMENTATION. IMPROVE EVERY BATCH. \nBrew Meister makes it ea...",
+    "description": "BREW SMARTER. TRACK FERMENTATION. IMPROVE EVERY BATCH. \nBrew Meister makes it easy to measure, monitor, and manage your brewing process. Whether you're making beer, kombucha, or hard seltzer, track fermentation in real time, compare batches, and hit your target gravity — all in one app. \n\nConnect Ea",
+    "category": "Home Brewers / Cocktail Enthusiasts",
+    "tags": [
+      "beer brewing calculator",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/brew-meister-track-your-beer/id1521627812?uo=4",
+    "icon": "🍺",
+    "rating": 4.70884,
+    "reviews": 656,
+    "developer": "Anton Paar ConsumerTec GmbH"
+  },
+  {
+    "id": 52,
+    "name": "HHAeXchange+",
+    "tagline": "HHAeXchange+ is the caregiver mobile app by HHAeXchange designed to support care...",
+    "description": "HHAeXchange+ is the caregiver mobile app by HHAeXchange designed to support caregivers and their clients. \nFrom the first clock-in of the day to the last recorded visit note, HHAeXchange+ makes it easier to deliver high-quality care while staying organized, EVV compliant, and connected. \n\nWith HHAeX",
+    "category": "Caregivers for Elderly",
+    "tags": [
+      "caregiver schedule app",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/hhaexchange/id1623129489?uo=4",
+    "icon": "🤝",
+    "rating": 4.15987,
+    "reviews": 1495,
+    "developer": "Homecare Software Solutions, LLC"
+  },
+  {
+    "id": 53,
+    "name": "Tab - The simple bill splitter",
+    "tagline": "Tab is the simple way to split a bill amongst friends. Snap a pic of the receipt...",
+    "description": "Tab is the simple way to split a bill amongst friends. Snap a pic of the receipt and tap your items to claim them. Tax and tip are calculated for you. No more back-of-the-napkin algebra or typing in prices by hand!\nHere’s how it works:\n\n- Take a picture of your itemized receipt. Tab automatically de",
+    "category": "Bill Splitting",
+    "tags": [
+      "bill splitter app",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/tab-the-simple-bill-splitter/id595068606?uo=4",
+    "icon": "🧾",
+    "rating": 4.21533,
+    "reviews": 1161,
+    "developer": "bring10, LLC"
+  },
+  {
+    "id": 54,
+    "name": "The Recipe Box To Go",
+    "tagline": "Everything you love about The Recipe Box has been lovingly frosted with swirls o...",
+    "description": "Everything you love about The Recipe Box has been lovingly frosted with swirls of vanilla mirror glaze and dark chocolate ganache, making every pixel glisten. The joy of cooking with our app is infectious, bringing smiles and delight to host and guest alike. We curated every mint sprig and dollop of",
+    "category": "Home Brewers / Cocktail Enthusiasts",
+    "tags": [
+      "homebrew recipe app",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/the-recipe-box-to-go/id474274646?uo=4",
+    "icon": "🍺",
+    "rating": 4.47581,
+    "reviews": 1158,
+    "developer": "Kathleen Tafel"
+  },
+  {
+    "id": 55,
+    "name": "Tippy: Cashless Tip Solutions",
+    "tagline": "Meet Tippy!\n  \nBeing financially empowered is an important part of financial suc...",
+    "description": "Meet Tippy!\n  \nBeing financially empowered is an important part of financial success.  With the \nTippy app, all service professionals can easily manage their tip income through \nfeatures like:\n\n- Immediate Access to Tip Funds- spend, save, or transfer!\n- Tip History\n- Customer History\n\nDownload the ",
+    "category": "Servers / Bartenders / Hospitality",
+    "tags": [
+      "tip pooling",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/tippy-cashless-tip-solutions/id1424269737?uo=4",
+    "icon": "🍽️",
+    "rating": 4.60065,
+    "reviews": 919,
+    "developer": "Tippy"
+  },
+  {
+    "id": 56,
+    "name": "PrimeLister: Crosslisting App",
+    "tagline": "Transform Your Poshmark Experience with Poshmark Bot! \n\nUnlock the power of auto...",
+    "description": "Transform Your Poshmark Experience with Poshmark Bot! \n\nUnlock the power of automation and skyrocket your Poshmark success with our all-in-one Poshmark automation tool. Designed for savvy sellers, Poshmark Pro Bot is your secret weapon to maximizing visibility, sales, and efficiency. Here's how we r",
+    "category": "Thrifters / Vintage Shoppers",
+    "tags": [
+      "poshmark listing helper",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/primelister-crosslisting-app/id6478108527?uo=4",
+    "icon": "👗",
+    "rating": 4.87852,
+    "reviews": 2445,
+    "developer": "PrimeLister"
+  },
+  {
+    "id": 57,
+    "name": "The Palmetto App",
+    "tagline": "Take control of your energy with the Palmetto app. Monitor your solar system, tr...",
+    "description": "Take control of your energy with the Palmetto app. Monitor your solar system, track home energy usage, connect with expert support, and maximize your savings — all in one place. Whether you're a solar customer or just starting your clean energy journey, Palmetto makes it easy to understand and optim",
+    "category": "Introverts",
+    "tags": [
+      "social energy app",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/the-palmetto-app/id1198633065?uo=4",
+    "icon": "🔋",
+    "rating": 4.27154,
+    "reviews": 1451,
+    "developer": "Palmetto Solar, LLC"
+  },
+  {
+    "id": 58,
+    "name": "AllBetter HomeFix: Home Repair",
+    "tagline": "Looking for a reliable way to find a handyman, plumber, electrician, or contract...",
+    "description": "Looking for a reliable way to find a handyman, plumber, electrician, or contractor near you? AllBetter HomeFix lets you post your project once and compare real bids from ID-verified local pros — with every payment protected by escrow.\n\nHOW IT WORKS\n► Post your project — describe the job and set your",
+    "category": "Home Maintenance",
+    "tags": [
+      "home repair log",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/allbetter-homefix-home-repair/id1098609798?uo=4",
+    "icon": "🔧",
+    "rating": 4.07921,
+    "reviews": 101,
+    "developer": "Chores R Us LLC"
+  },
+  {
+    "id": 59,
+    "name": "Penske Driver",
+    "tagline": "Penske Driver™ is a free app, providing drivers with the tools to complete their...",
+    "description": "Penske Driver™ is a free app, providing drivers with the tools to complete their daily tasks, and keep them complaint with the electronic logging device (ELD) mandate when in Penske rental trucks. The Penske Driver app enables truck drivers to:\n\n·         Log Hours of Service (HOS) in Penske rental ",
+    "category": "Truck Drivers / Delivery",
+    "tags": [
+      "hours of service trucking",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/penske-driver/id1161785271?uo=4",
+    "icon": "🚚",
+    "rating": 4.20235,
+    "reviews": 2629,
+    "developer": "Penske Truck Leasing Co. L.P"
+  },
+  {
+    "id": 60,
+    "name": "Visible: Pacing for illness",
+    "tagline": "Do you live with an energy-limiting health condition? Join over 250,000+ people ...",
+    "description": "Do you live with an energy-limiting health condition? Join over 250,000+ people with Long Covid, ME/CFS, POTS, Fibromyalgia, chronic fatigue and more who are improving their pacing with Visible.\n\nGet more from the energy you have. Pacing (balancing activity and rest) is one of the best ways to live ",
+    "category": "People with Chronic Illness",
+    "tags": [
+      "symptom tracker app",
+      "iOS"
+    ],
+    "url": "https://apps.apple.com/us/app/visible-pacing-for-illness/id1624474919?uo=4",
+    "icon": "💊",
+    "rating": 4.76635,
+    "reviews": 3822,
+    "developer": "Visible Health Inc. (US)"
   }
 ]
